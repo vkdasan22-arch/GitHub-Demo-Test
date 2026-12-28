@@ -1,2 +1,0 @@
-This is my First Git course
-Git Commit I have learned
