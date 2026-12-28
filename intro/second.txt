@@ -1,3 +1,0 @@
-Igniton
-Python
-Dockers
